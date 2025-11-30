@@ -1,0 +1,604 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": 2,
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": 3,
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": 4,
+      "title": "The Dark Knight",
+      "genre": "Action",
+      "year": 2008
+    },
+    {
+      "id": 5,
+      "title": "Interstellar",
+      "genre": "Sci-Fi",
+      "year": 2014
+    },
+    {
+      "id": 6,
+      "title": "The Matrix",
+      "genre": "Sci-Fi",
+      "year": 1999
+    },
+    {
+      "id": 7,
+      "title": "Avatar",
+      "genre": "Fantasy",
+      "year": 2009
+    },
+    {
+      "id": 8,
+      "title": "Titanic",
+      "genre": "Drama",
+      "year": 1997
+    },
+    {
+      "id": 9,
+      "title": "Gladiator",
+      "genre": "Action",
+      "year": 2000
+    },
+    {
+      "id": 10,
+      "title": "Forrest Gump",
+      "genre": "Drama",
+      "year": 1994
+    },
+    {
+      "id": 11,
+      "title": "The Lion King",
+      "genre": "Animation",
+      "year": 1994
+    },
+    {
+      "id": 12,
+      "title": "Joker",
+      "genre": "Thriller",
+      "year": 2019
+    },
+    {
+      "id": 13,
+      "title": "Avengers: Endgame",
+      "genre": "Action",
+      "year": 2019
+    },
+    {
+      "id": 14,
+      "title": "Frozen",
+      "genre": "Animation",
+      "year": 2013
+    },
+    {
+      "id": 15,
+      "title": "John Wick",
+      "genre": "Action",
+      "year": 2014
+    },
+    {
+      "id": 16,
+      "title": "Spider-Man: No Way Home",
+      "genre": "Action",
+      "year": 2021
+    },
+    {
+      "id": 17,
+      "title": "Iron Man",
+      "genre": "Action",
+      "year": 2008
+    },
+    {
+      "id": 18,
+      "title": "Black Panther",
+      "genre": "Action",
+      "year": 2018
+    },
+    {
+      "id": 19,
+      "title": "Doctor Strange",
+      "genre": "Fantasy",
+      "year": 2016
+    },
+    {
+      "id": 20,
+      "title": "Shang-Chi",
+      "genre": "Action",
+      "year": 2021
+    },
+    {
+      "id": 21,
+      "title": "The Godfather",
+      "genre": "Crime",
+      "year": 1972
+    },
+    {
+      "id": 22,
+      "title": "The Godfather Part II",
+      "genre": "Crime",
+      "year": 1974
+    },
+    {
+      "id": 23,
+      "title": "The Shawshank Redemption",
+      "genre": "Drama",
+      "year": 1994
+    },
+    {
+      "id": 24,
+      "title": "The Green Mile",
+      "genre": "Drama",
+      "year": 1999
+    },
+    {
+      "id": 25,
+      "title": "Fight Club",
+      "genre": "Drama",
+      "year": 1999
+    },
+    {
+      "id": 26,
+      "title": "Se7en",
+      "genre": "Thriller",
+      "year": 1995
+    },
+    {
+      "id": 27,
+      "title": "The Prestige",
+      "genre": "Mystery",
+      "year": 2006
+    },
+    {
+      "id": 28,
+      "title": "Memento",
+      "genre": "Thriller",
+      "year": 2000
+    },
+    {
+      "id": 29,
+      "title": "The Departed",
+      "genre": "Crime",
+      "year": 2006
+    },
+    {
+      "id": 30,
+      "title": "Goodfellas",
+      "genre": "Crime",
+      "year": 1990
+    },
+    {
+      "id": 31,
+      "title": "The Wolf of Wall Street",
+      "genre": "Biography",
+      "year": 2013
+    },
+    {
+      "id": 32,
+      "title": "The Social Network",
+      "genre": "Biography",
+      "year": 2010
+    },
+    {
+      "id": 33,
+      "title": "Whiplash",
+      "genre": "Drama",
+      "year": 2014
+    },
+    {
+      "id": 34,
+      "title": "La La Land",
+      "genre": "Musical",
+      "year": 2016
+    },
+    {
+      "id": 35,
+      "title": "1917",
+      "genre": "War",
+      "year": 2019
+    },
+    {
+      "id": 36,
+      "title": "Saving Private Ryan",
+      "genre": "War",
+      "year": 1998
+    },
+    {
+      "id": 37,
+      "title": "Dunkirk",
+      "genre": "War",
+      "year": 2017
+    },
+    {
+      "id": 38,
+      "title": "The Hurt Locker",
+      "genre": "War",
+      "year": 2008
+    },
+    {
+      "id": 39,
+      "title": "The Pianist",
+      "genre": "Biography",
+      "year": 2002
+    },
+    {
+      "id": 40,
+      "title": "Schindler's List",
+      "genre": "History",
+      "year": 1993
+    },
+    {
+      "id": 41,
+      "title": "The Conjuring",
+      "genre": "Horror",
+      "year": 2013
+    },
+    {
+      "id": 42,
+      "title": "Annabelle",
+      "genre": "Horror",
+      "year": 2014
+    },
+    {
+      "id": 43,
+      "title": "It",
+      "genre": "Horror",
+      "year": 2017
+    },
+    {
+      "id": 44,
+      "title": "It Chapter Two",
+      "genre": "Horror",
+      "year": 2019
+    },
+    {
+      "id": 45,
+      "title": "Hereditary",
+      "genre": "Horror",
+      "year": 2018
+    },
+    {
+      "id": 46,
+      "title": "Insidious",
+      "genre": "Horror",
+      "year": 2010
+    },
+    {
+      "id": 47,
+      "title": "The Nun",
+      "genre": "Horror",
+      "year": 2018
+    },
+    {
+      "id": 48,
+      "title": "Parasite",
+      "genre": "Thriller",
+      "year": 2019
+    },
+    {
+      "id": 49,
+      "title": "Train to Busan",
+      "genre": "Horror",
+      "year": 2016
+    },
+    {
+      "id": 50,
+      "title": "Oldboy",
+      "genre": "Thriller",
+      "year": 2003
+    },
+    {
+      "id": 51,
+      "title": "The Notebook",
+      "genre": "Romance",
+      "year": 2004
+    },
+    {
+      "id": 52,
+      "title": "A Walk to Remember",
+      "genre": "Romance",
+      "year": 2002
+    },
+    {
+      "id": 53,
+      "title": "Me Before You",
+      "genre": "Romance",
+      "year": 2016
+    },
+    {
+      "id": 54,
+      "title": "The Fault in Our Stars",
+      "genre": "Romance",
+      "year": 2014
+    },
+    {
+      "id": 55,
+      "title": "Twilight",
+      "genre": "Romance",
+      "year": 2008
+    },
+    {
+      "id": 56,
+      "title": "50 First Dates",
+      "genre": "Romance",
+      "year": 2004
+    },
+    {
+      "id": 57,
+      "title": "Crazy Rich Asians",
+      "genre": "Romance",
+      "year": 2018
+    },
+    {
+      "id": 58,
+      "title": "The Hangover",
+      "genre": "Comedy",
+      "year": 2009
+    },
+    {
+      "id": 59,
+      "title": "Superbad",
+      "genre": "Comedy",
+      "year": 2007
+    },
+    {
+      "id": 60,
+      "title": "Jumanji: Welcome to the Jungle",
+      "genre": "Comedy",
+      "year": 2017
+    },
+    {
+      "id": 61,
+      "title": "Home Alone",
+      "genre": "Comedy",
+      "year": 1990
+    },
+    {
+      "id": 62,
+      "title": "Barbie",
+      "genre": "Comedy",
+      "year": 2023
+    },
+    {
+      "id": 63,
+      "title": "Minions",
+      "genre": "Animation",
+      "year": 2015
+    },
+    {
+      "id": 64,
+      "title": "Shrek",
+      "genre": "Animation",
+      "year": 2001
+    },
+    {
+      "id": 65,
+      "title": "Kung Fu Panda",
+      "genre": "Animation",
+      "year": 2008
+    },
+    {
+      "id": 66,
+      "title": "How to Train Your Dragon",
+      "genre": "Animation",
+      "year": 2010
+    },
+    {
+      "id": 67,
+      "title": "Toy Story",
+      "genre": "Animation",
+      "year": 1995
+    },
+    {
+      "id": 68,
+      "title": "Finding Nemo",
+      "genre": "Animation",
+      "year": 2003
+    },
+    {
+      "id": 69,
+      "title": "Cars",
+      "genre": "Animation",
+      "year": 2006
+    },
+    {
+      "id": 70,
+      "title": "Up",
+      "genre": "Animation",
+      "year": 2009
+    },
+    {
+      "id": 71,
+      "title": "Soul",
+      "genre": "Animation",
+      "year": 2020
+    },
+    {
+      "id": 72,
+      "title": "Moana",
+      "genre": "Animation",
+      "year": 2016
+    },
+    {
+      "id": 73,
+      "title": "Coco",
+      "genre": "Animation",
+      "year": 2017
+    },
+    {
+      "id": 74,
+      "title": "Inside Out",
+      "genre": "Animation",
+      "year": 2015
+    },
+    {
+      "id": 75,
+      "title": "WALL·E",
+      "genre": "Animation",
+      "year": 2008
+    },
+    {
+      "id": 76,
+      "title": "Ratatouille",
+      "genre": "Animation",
+      "year": 2007
+    },
+    {
+      "id": 77,
+      "title": "The Avengers",
+      "genre": "Action",
+      "year": 2012
+    },
+    {
+      "id": 78,
+      "title": "Avengers: Infinity War",
+      "genre": "Action",
+      "year": 2018
+    },
+    {
+      "id": 79,
+      "title": "Captain America: Civil War",
+      "genre": "Action",
+      "year": 2016
+    },
+    {
+      "id": 80,
+      "title": "Thor: Ragnarok",
+      "genre": "Action",
+      "year": 2017
+    },
+    {
+      "id": 81,
+      "title": "Man of Steel",
+      "genre": "Action",
+      "year": 2013
+    },
+    {
+      "id": 82,
+      "title": "The Flash",
+      "genre": "Action",
+      "year": 2023
+    },
+    {
+      "id": 83,
+      "title": "Aquaman",
+      "genre": "Action",
+      "year": 2018
+    },
+    {
+      "id": 84,
+      "title": "Wonder Woman",
+      "genre": "Action",
+      "year": 2017
+    },
+    {
+      "id": 85,
+      "title": "The Batman",
+      "genre": "Action",
+      "year": 2022
+    },
+    {
+      "id": 86,
+      "title": "Deadpool",
+      "genre": "Action",
+      "year": 2016
+    },
+    {
+      "id": 87,
+      "title": "Logan",
+      "genre": "Action",
+      "year": 2017
+    },
+    {
+      "id": 88,
+      "title": "Mad Max: Fury Road",
+      "genre": "Action",
+      "year": 2015
+    },
+    {
+      "id": 89,
+      "title": "Tenet",
+      "genre": "Sci-Fi",
+      "year": 2020
+    },
+    {
+      "id": 90,
+      "title": "Arrival",
+      "genre": "Sci-Fi",
+      "year": 2016
+    },
+    {
+      "id": 91,
+      "title": "Lucy",
+      "genre": "Sci-Fi",
+      "year": 2014
+    },
+    {
+      "id": 92,
+      "title": "Elysium",
+      "genre": "Sci-Fi",
+      "year": 2013
+    },
+    {
+      "id": 93,
+      "title": "Oblivion",
+      "genre": "Sci-Fi",
+      "year": 2013
+    },
+    {
+      "id": 94,
+      "title": "Gravity",
+      "genre": "Sci-Fi",
+      "year": 2013
+    },
+    {
+      "id": 95,
+      "title": "Edge of Tomorrow",
+      "genre": "Sci-Fi",
+      "year": 2014
+    },
+    {
+      "id": 96,
+      "title": "The Revenant",
+      "genre": "Drama",
+      "year": 2015
+    },
+    {
+      "id": 97,
+      "title": "The Big Short",
+      "genre": "Biography",
+      "year": 2015
+    },
+    {
+      "id": 98,
+      "title": "The Irishman",
+      "genre": "Crime",
+      "year": 2019
+    },
+    {
+      "id": 99,
+      "title": "Knives Out",
+      "genre": "Mystery",
+      "year": 2019
+    },
+    {
+      "id": 100,
+      "title": "Oppenheimer",
+      "genre": "Biography",
+      "year": 2023
+    }
+  ]
+}

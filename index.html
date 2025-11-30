@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Manager</title>
+    <style>
+        body { font-family: Arial; margin: 30px; background: #f2f2f2; }
+        h1 { margin-bottom: 10px; }
+        form, .movie-item { background: white; padding: 15px; margin-bottom: 15px; border-radius: 6px; }
+        input { padding: 8px; margin-right: 8px; }
+        button { padding: 8px 13px; cursor: pointer; }
+        #movie-list div { margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <h1>Movie Collection Manager</h1>
+
+    <form id="add-movie-form">
+        <h3>Add New Movie</h3>
+        <input type="text" id="title" placeholder="Title" required>
+        <input type="text" id="genre" placeholder="Genre">
+        <input type="number" id="year" placeholder="Release Year" required>
+        <button type="submit">Add Movie</button>
+    </form>
+
+    <h2>Movie List</h2>
+
+    <input type="text" id="search-input" placeholder="Search movies by title or genre">
+
+    <div id="movie-list"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
